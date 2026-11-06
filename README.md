@@ -24,4 +24,4 @@ Software & Automation Developer focused on building event-driven architectures, 
 
 ### 📫 Connect with Me
 
-* **LinkedIn:** [linkedin.com/in/seu-perfil](https://linkedin.com/in/raphael-araripe)
+* **LinkedIn:** [linkedin.com/in/raphael-araripe](https://linkedin.com/in/raphael-araripe)
