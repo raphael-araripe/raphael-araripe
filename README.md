@@ -16,7 +16,7 @@ Backend Developer focused on building secure, testable, and scalable **RESTful A
 
 ### 🚀 Featured Projects
 
-- 🃏 **[TCG Market Tracker API](https://github.com/raphael-araripe/SEU-REPOSITORIO-TCG)**
+- 🃏 **[TCG Market Tracker API](https://github.com/raphael-araripe/tcg-market-tracker-api)**
   - RESTful API built with **Java 21**, **Spring Boot**, and **PostgreSQL 16** (re-architected from a Python CLI) to track and analyze Yu-Gi-Oh! TCG market prices.
   - Integrates with the **CardTrader API v2** for automated price synchronization and calculates analytics such as 7-day/30-day moving averages and percentage price variations.
   - Engineered with **Flyway** database migrations, **Docker Compose** for reproducible environments, and unit tests using **JUnit 5** and **Mockito**.
